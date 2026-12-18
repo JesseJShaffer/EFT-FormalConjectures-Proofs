@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos723",
+  "solution_module": "Solution.Erdos723",
+  "theorem_names": [
+    "Erdos723.erdos_723.variants.prime_power_is_projplane_order"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

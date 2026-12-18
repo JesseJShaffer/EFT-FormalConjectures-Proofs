@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "EFT Formal Conjectures Proofs — Bundle 3 (Unconditional PNT-Free Proof of Colton's Conjecture, OEIS A111291)"
+  authors: ["Jesse J. Shaffer I"]
+  responsible_maintainers: ["Jesse J. Shaffer I"]
+  license: "Apache-2.0"
+  description: >
+    Self-contained, PNT-free Lean 4.36.0 formalization by Jesse J. Shaffer I proving Simon Colton's
+    1999 conjecture on refactorable numbers (`OeisA111291.colton_conjecture`: `∀ n : ℕ, π(n) ≤ 2 T(n)`,
+    resolving the open range below Zelinsky's 2002 cutoff `7.42 × 10^13`) together with the asymptotic
+    bound `OeisA111291.conjecture` (`∀ᶠ x in atTop, T(x) ≥ x / (2 log x)`), matching
+    `FormalConjectures/OEIS/111291.lean` in google-deepmind/formal-conjectures verbatim.
+
+sources:
+  - title: "Refactorable numbers - a machine invention"
+    authors: ["Simon Colton"]
+    id: "https://cs.uwaterloo.ca/journals/JIS/colton/joisol.html"
+    type: "article"
+    location: "Conjecture (Journal of Integer Sequences 2, 1999, Article 99.1.2)"
+    relationship: "proves"
+    note: "Proves π(n) ≤ 2 T(n) unconditionally for all n : ℕ."
+  - title: "Tau numbers: a partial proof of a conjecture and other results"
+    authors: ["Joshua Zelinsky"]
+    id: "https://cs.uwaterloo.ca/journals/JIS/VOL5/Zelinsky/zelinsky9.pdf"
+    type: "article"
+    location: "Theorem 7 & Open Finite Range < 7.42 × 10^13 (Journal of Integer Sequences 5, 2002, Article 02.2.8)"
+    relationship: "extends"
+  - title: "Formal Conjectures Repository (Google DeepMind)"
+    authors: ["The Formal Conjectures Authors"]
+    id: "https://github.com/google-deepmind/formal-conjectures"
+    type: "other"
+    relationship: "formalizes"
+    note: "Matches FormalConjectures/OEIS/111291.lean (commit cf95275a) verbatim."
+
+classification:
+  arxiv: [math.NT]
+  msc2020: [11A25, 11N05, 11Y70]
+
+status:
+  scope: >
+    Complete, unconditional, PNT-free Lean 4.36.0 proof of Colton's Conjecture (`OeisA111291.colton_conjecture`)
+    for all n : ℕ and the asymptotic theorem (`OeisA111291.conjecture`), using only standard Lean axioms
+    (propext, Classical.choice, Quot.sound) with zero sorrys and zero native_decide axioms.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: "OeisA111291.colton_conjecture"
+      file: "Solution/OeisA111291.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/OeisA111291.json"
+    - declaration: "OeisA111291.conjecture"
+      file: "Solution/OeisA111291.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/OeisA111291.json"
+
+automation:
+  methods:
+    - method: "agent"
+    - method: "manual"
+  notes: "Lean 4 proofs developed within the ExactFlickerTheorem research program under the mathematical direction and verification of Jesse J. Shaffer I."
+
+review:
+  status: "self-assessed"
+  notes: "Verified with Lean 4.36.0 (-DwarningAsError=true), leanchecker, #print axioms, and kernel Comparator statement equivalence."

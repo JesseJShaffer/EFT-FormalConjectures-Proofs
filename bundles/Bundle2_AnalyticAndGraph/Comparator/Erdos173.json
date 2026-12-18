@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos173",
+  "solution_module": "Solution.Erdos173",
+  "theorem_names": [
+    "Erdos173.erdos_173.variants.equilateral_exception"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

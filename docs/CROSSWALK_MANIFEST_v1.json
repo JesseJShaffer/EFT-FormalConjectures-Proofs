@@ -1,0 +1,531 @@
+{
+  "schema_version": "1.1.0",
+  "author": "Jesse J. Shaffer I",
+  "repository": "https://github.com/JesseJShaffer/EFT-FormalConjectures-Proofs",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "8f0b06a5e55dda386538d4d631fca67d6a523055",
+  "upstream_formal_conjectures_commit": "cf95275a",
+  "total_problem_modules": 46,
+  "total_verified_theorems": 59,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verification_receipts": [
+    {
+      "bundle": "Bundle1_PureDiscrete",
+      "files_compiled": 76,
+      "non_challenge_modules_leanchecked": 52,
+      "theorems_verified": 32,
+      "elapsed_sec": 378.29
+    },
+    {
+      "bundle": "Bundle2_AnalyticAndGraph",
+      "files_compiled": 64,
+      "non_challenge_modules_leanchecked": 43,
+      "theorems_verified": 25,
+      "elapsed_sec": 427.68
+    },
+    {
+      "bundle": "Bundle3_ColtonA111291",
+      "files_compiled": 32,
+      "non_challenge_modules_leanchecked": 31,
+      "theorems_verified": 2,
+      "elapsed_sec": 805.13
+    }
+  ],
+  "bundles": {
+    "Bundle1_PureDiscrete": {
+      "problem_module_count": 24,
+      "theorem_count": 32,
+      "modules": [
+        {
+          "problem_module": "AgohGiuga",
+          "upstream_file": "FormalConjectures/Wikipedia/AgohGiuga.lean",
+          "challenge_module": "Challenge.AgohGiuga",
+          "solution_module": "Solution.AgohGiuga",
+          "comparator_config": "Comparator/AgohGiuga.json",
+          "theorems": [
+            "AgohGiuga.agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga"
+          ]
+        },
+        {
+          "problem_module": "ClaudesCycles",
+          "upstream_file": "FormalConjectures/Paper/ClaudesCycles.lean",
+          "challenge_module": "Challenge.ClaudesCycles",
+          "solution_module": "Solution.ClaudesCycles",
+          "comparator_config": "Comparator/ClaudesCycles.json",
+          "theorems": [
+            "ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2"
+          ]
+        },
+        {
+          "problem_module": "Erdos1008",
+          "upstream_file": "FormalConjectures/ErdosProblems/1008.lean",
+          "challenge_module": "Challenge.Erdos1008",
+          "solution_module": "Solution.Erdos1008",
+          "comparator_config": "Comparator/Erdos1008.json",
+          "theorems": [
+            "Erdos1008.erdos_1008.variants.folkman"
+          ]
+        },
+        {
+          "problem_module": "Erdos1189",
+          "upstream_file": "FormalConjectures/ErdosProblems/1189.lean",
+          "challenge_module": "Challenge.Erdos1189",
+          "solution_module": "Solution.Erdos1189",
+          "comparator_config": "Comparator/Erdos1189.json",
+          "theorems": [
+            "Erdos1189.erdos_1189.variants.simpson"
+          ]
+        },
+        {
+          "problem_module": "Erdos138",
+          "upstream_file": "FormalConjectures/ErdosProblems/138.lean",
+          "challenge_module": "Challenge.Erdos138",
+          "solution_module": "Solution.Erdos138",
+          "comparator_config": "Comparator/Erdos138.json",
+          "theorems": [
+            "Erdos138.monoAP_guarantee_set_nonempty"
+          ]
+        },
+        {
+          "problem_module": "Erdos150",
+          "upstream_file": "FormalConjectures/ErdosProblems/150.lean",
+          "challenge_module": "Challenge.Erdos150",
+          "solution_module": "Solution.Erdos150",
+          "comparator_config": "Comparator/Erdos150.json",
+          "theorems": [
+            "Erdos150.erdos_150.variants.seymour",
+            "Erdos150.erdos_150.variants.erdos_nesetril"
+          ]
+        },
+        {
+          "problem_module": "Erdos151",
+          "upstream_file": "FormalConjectures/ErdosProblems/151.lean",
+          "challenge_module": "Challenge.Erdos151",
+          "solution_module": "Solution.Erdos151",
+          "comparator_config": "Comparator/Erdos151.json",
+          "theorems": [
+            "Erdos151.erdos_151.variants.cliqueFree_three",
+            "Erdos151.erdos_151.variants.sqrt_bound"
+          ]
+        },
+        {
+          "problem_module": "Erdos23",
+          "upstream_file": "FormalConjectures/ErdosProblems/23.lean",
+          "challenge_module": "Challenge.Erdos23",
+          "solution_module": "Solution.Erdos23",
+          "comparator_config": "Comparator/Erdos23.json",
+          "theorems": [
+            "Erdos23.erdos_23.variants.n5_tight"
+          ]
+        },
+        {
+          "problem_module": "Erdos273",
+          "upstream_file": "FormalConjectures/ErdosProblems/273.lean",
+          "challenge_module": "Challenge.Erdos273",
+          "solution_module": "Solution.Erdos273",
+          "comparator_config": "Comparator/Erdos273.json",
+          "theorems": [
+            "Erdos273.erdos_273.variants.three"
+          ]
+        },
+        {
+          "problem_module": "Erdos291",
+          "upstream_file": "FormalConjectures/ErdosProblems/291.lean",
+          "challenge_module": "Challenge.Erdos291",
+          "solution_module": "Solution.Erdos291",
+          "comparator_config": "Comparator/Erdos291.json",
+          "theorems": [
+            "Erdos291.erdos_291.parts.ii"
+          ]
+        },
+        {
+          "problem_module": "Erdos292",
+          "upstream_file": "FormalConjectures/ErdosProblems/292.lean",
+          "challenge_module": "Challenge.Erdos292",
+          "solution_module": "Solution.Erdos292",
+          "comparator_config": "Comparator/Erdos292.json",
+          "theorems": [
+            "Erdos292.erdos_292.variants.mul",
+            "Erdos292.erdos_292.variants.prime_pow",
+            "Erdos292.erdos_292.variants.two_mul"
+          ]
+        },
+        {
+          "problem_module": "Erdos602",
+          "upstream_file": "FormalConjectures/ErdosProblems/602.lean",
+          "challenge_module": "Challenge.Erdos602",
+          "solution_module": "Solution.Erdos602",
+          "comparator_config": "Comparator/Erdos602.json",
+          "theorems": [
+            "Erdos602.erdos_602.variants.countable_index"
+          ]
+        },
+        {
+          "problem_module": "Erdos629",
+          "upstream_file": "FormalConjectures/ErdosProblems/629.lean",
+          "challenge_module": "Challenge.Erdos629",
+          "solution_module": "Solution.Erdos629",
+          "comparator_config": "Comparator/Erdos629.json",
+          "theorems": [
+            "Erdos629.erdos_629.variants.n_two"
+          ]
+        },
+        {
+          "problem_module": "Erdos723",
+          "upstream_file": "FormalConjectures/ErdosProblems/723.lean",
+          "challenge_module": "Challenge.Erdos723",
+          "solution_module": "Solution.Erdos723",
+          "comparator_config": "Comparator/Erdos723.json",
+          "theorems": [
+            "Erdos723.erdos_723.variants.prime_power_is_projplane_order"
+          ]
+        },
+        {
+          "problem_module": "Erdos778",
+          "upstream_file": "FormalConjectures/ErdosProblems/778.lean",
+          "challenge_module": "Challenge.Erdos778",
+          "solution_module": "Solution.Erdos778",
+          "comparator_config": "Comparator/Erdos778.json",
+          "theorems": [
+            "Erdos778.erdos_778.variants.clique_succ"
+          ]
+        },
+        {
+          "problem_module": "Erdos934",
+          "upstream_file": "FormalConjectures/ErdosProblems/934.lean",
+          "challenge_module": "Challenge.Erdos934",
+          "solution_module": "Solution.Erdos934",
+          "comparator_config": "Comparator/Erdos934.json",
+          "theorems": [
+            "Erdos934.erdos_934.variants.h_one",
+            "Erdos934.erdos_934.variants.h_two"
+          ]
+        },
+        {
+          "problem_module": "EswarathasanLevineConjecture",
+          "upstream_file": "FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean",
+          "challenge_module": "Challenge.EswarathasanLevineConjecture",
+          "solution_module": "Solution.EswarathasanLevineConjecture",
+          "comparator_config": "Comparator/EswarathasanLevineConjecture.json",
+          "theorems": [
+            "EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset"
+          ]
+        },
+        {
+          "problem_module": "Green22",
+          "upstream_file": "FormalConjectures/GreensOpenProblems/22.lean",
+          "challenge_module": "Challenge.Green22",
+          "solution_module": "Solution.Green22",
+          "comparator_config": "Comparator/Green22.json",
+          "theorems": [
+            "Green22.green_22.variants.lower_nine"
+          ]
+        },
+        {
+          "problem_module": "Mersenne",
+          "upstream_file": "FormalConjectures/Wikipedia/Mersenne.lean",
+          "challenge_module": "Challenge.Mersenne",
+          "solution_module": "Solution.Mersenne",
+          "comparator_config": "Comparator/Mersenne.json",
+          "theorems": [
+            "Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne"
+          ]
+        },
+        {
+          "problem_module": "OeisA100478",
+          "upstream_file": "FormalConjectures/OEIS/100478.lean",
+          "challenge_module": "Challenge.OeisA100478",
+          "solution_module": "Solution.OeisA100478",
+          "comparator_config": "Comparator/OeisA100478.json",
+          "theorems": [
+            "OeisA100478.conjecture"
+          ]
+        },
+        {
+          "problem_module": "RamseyNumbers",
+          "upstream_file": "FormalConjectures/Wikipedia/RamseyNumbers.lean",
+          "challenge_module": "Challenge.RamseyNumbers",
+          "solution_module": "Solution.RamseyNumbers",
+          "comparator_config": "Comparator/RamseyNumbers.json",
+          "theorems": [
+            "RamseyNumbers.ramsey_number_three_three",
+            "RamseyNumbers.ramsey_number_three_four",
+            "RamseyNumbers.ramsey_number_three_five",
+            "RamseyNumbers.ramsey_number_four_four"
+          ]
+        },
+        {
+          "problem_module": "RowlandSequence",
+          "upstream_file": "FormalConjectures/Wikipedia/RowlandSequence.lean",
+          "challenge_module": "Challenge.RowlandSequence",
+          "solution_module": "Solution.RowlandSequence",
+          "comparator_config": "Comparator/RowlandSequence.json",
+          "theorems": [
+            "RowlandSequence.rowland_diff_eq_one_or_prime"
+          ]
+        },
+        {
+          "problem_module": "SeymourSecondNeighborhoodConjecture",
+          "upstream_file": "FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean",
+          "challenge_module": "Challenge.SeymourSecondNeighborhoodConjecture",
+          "solution_module": "Solution.SeymourSecondNeighborhoodConjecture",
+          "comparator_config": "Comparator/SeymourSecondNeighborhoodConjecture.json",
+          "theorems": [
+            "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament"
+          ]
+        },
+        {
+          "problem_module": "SumnerUniversalTournamentConjecture",
+          "upstream_file": "FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean",
+          "challenge_module": "Challenge.SumnerUniversalTournamentConjecture",
+          "solution_module": "Solution.SumnerUniversalTournamentConjecture",
+          "comparator_config": "Comparator/SumnerUniversalTournamentConjecture.json",
+          "theorems": [
+            "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp"
+          ]
+        }
+      ]
+    },
+    "Bundle2_AnalyticAndGraph": {
+      "problem_module_count": 21,
+      "theorem_count": 25,
+      "modules": [
+        {
+          "problem_module": "CramerConjecture",
+          "upstream_file": "FormalConjectures/Wikipedia/CramerConjecture.lean",
+          "challenge_module": "Challenge.CramerConjecture",
+          "solution_module": "Solution.CramerConjecture",
+          "comparator_config": "Comparator/CramerConjecture.json",
+          "theorems": [
+            "CramerConjecture.cramer_conjecture.variants.westzynthius"
+          ]
+        },
+        {
+          "problem_module": "Erdos1084",
+          "upstream_file": "FormalConjectures/ErdosProblems/1084.lean",
+          "challenge_module": "Challenge.Erdos1084",
+          "solution_module": "Solution.Erdos1084",
+          "comparator_config": "Comparator/Erdos1084.json",
+          "theorems": [
+            "Erdos1084.erdos_1084.variants.easy_upper_d2"
+          ]
+        },
+        {
+          "problem_module": "Erdos1148",
+          "upstream_file": "FormalConjectures/ErdosProblems/1148.lean",
+          "challenge_module": "Challenge.Erdos1148",
+          "solution_module": "Solution.Erdos1148",
+          "comparator_config": "Comparator/Erdos1148.json",
+          "theorems": [
+            "Erdos1148.erdos_1148.variants.weaker"
+          ]
+        },
+        {
+          "problem_module": "Erdos1184",
+          "upstream_file": "FormalConjectures/ErdosProblems/1184.lean",
+          "challenge_module": "Challenge.Erdos1184",
+          "solution_module": "Solution.Erdos1184",
+          "comparator_config": "Comparator/Erdos1184.json",
+          "theorems": [
+            "Erdos1184.erdos_1184.variants.upper"
+          ]
+        },
+        {
+          "problem_module": "Erdos1191",
+          "upstream_file": "FormalConjectures/ErdosProblems/1191.lean",
+          "challenge_module": "Challenge.Erdos1191",
+          "solution_module": "Solution.Erdos1191",
+          "comparator_config": "Comparator/Erdos1191.json",
+          "theorems": [
+            "Erdos1191.erdos_1191.variants.liminf_le"
+          ]
+        },
+        {
+          "problem_module": "Erdos1194",
+          "upstream_file": "FormalConjectures/ErdosProblems/1194.lean",
+          "challenge_module": "Challenge.Erdos1194",
+          "solution_module": "Solution.Erdos1194",
+          "comparator_config": "Comparator/Erdos1194.json",
+          "theorems": [
+            "Erdos1194.erdos_1194.variants.limsup_eq_top"
+          ]
+        },
+        {
+          "problem_module": "Erdos1201",
+          "upstream_file": "FormalConjectures/ErdosProblems/1201.lean",
+          "challenge_module": "Challenge.Erdos1201",
+          "solution_module": "Solution.Erdos1201",
+          "comparator_config": "Comparator/Erdos1201.json",
+          "theorems": [
+            "Erdos1201.erdos_1201.variants.epsilon_half"
+          ]
+        },
+        {
+          "problem_module": "Erdos133",
+          "upstream_file": "FormalConjectures/ErdosProblems/133.lean",
+          "challenge_module": "Challenge.Erdos133",
+          "solution_module": "Solution.Erdos133",
+          "comparator_config": "Comparator/Erdos133.json",
+          "theorems": [
+            "Erdos133.erdos_133.variants.lower_bound"
+          ]
+        },
+        {
+          "problem_module": "Erdos156",
+          "upstream_file": "FormalConjectures/ErdosProblems/156.lean",
+          "challenge_module": "Challenge.Erdos156",
+          "solution_module": "Solution.Erdos156",
+          "comparator_config": "Comparator/Erdos156.json",
+          "theorems": [
+            "Erdos156.erdos_156.variants.greedy_lower_bound"
+          ]
+        },
+        {
+          "problem_module": "Erdos173",
+          "upstream_file": "FormalConjectures/ErdosProblems/173.lean",
+          "challenge_module": "Challenge.Erdos173",
+          "solution_module": "Solution.Erdos173",
+          "comparator_config": "Comparator/Erdos173.json",
+          "theorems": [
+            "Erdos173.erdos_173.variants.equilateral_exception"
+          ]
+        },
+        {
+          "problem_module": "Erdos174",
+          "upstream_file": "FormalConjectures/ErdosProblems/174.lean",
+          "challenge_module": "Challenge.Erdos174",
+          "solution_module": "Solution.Erdos174",
+          "comparator_config": "Comparator/Erdos174.json",
+          "theorems": [
+            "Erdos174.erdos_174.variants.spherical"
+          ]
+        },
+        {
+          "problem_module": "Erdos30",
+          "upstream_file": "FormalConjectures/ErdosProblems/30.lean",
+          "challenge_module": "Challenge.Erdos30",
+          "solution_module": "Solution.Erdos30",
+          "comparator_config": "Comparator/Erdos30.json",
+          "theorems": [
+            "Erdos30.erdos_30.variants.erdos_turan"
+          ]
+        },
+        {
+          "problem_module": "Erdos318",
+          "upstream_file": "FormalConjectures/ErdosProblems/318.lean",
+          "challenge_module": "Challenge.Erdos318",
+          "solution_module": "Solution.Erdos318",
+          "comparator_config": "Comparator/Erdos318.json",
+          "theorems": [
+            "Erdos318.erdos_318.variants.contain_single_even",
+            "Erdos318.erdos_318.parts.i"
+          ]
+        },
+        {
+          "problem_module": "Erdos367",
+          "upstream_file": "FormalConjectures/ErdosProblems/367.lean",
+          "challenge_module": "Challenge.Erdos367",
+          "solution_module": "Solution.Erdos367",
+          "comparator_config": "Comparator/Erdos367.json",
+          "theorems": [
+            "Erdos367.erdos_367.parts.ii",
+            "Erdos367.erdos_367.variants.k_le_two",
+            "Erdos367.erdos_367.variants.k_ge_three_lower"
+          ]
+        },
+        {
+          "problem_module": "Erdos499",
+          "upstream_file": "FormalConjectures/ErdosProblems/499.lean",
+          "challenge_module": "Challenge.Erdos499",
+          "solution_module": "Solution.Erdos499",
+          "comparator_config": "Comparator/Erdos499.json",
+          "theorems": [
+            "Erdos499.erdos_499.variants.one_le"
+          ]
+        },
+        {
+          "problem_module": "Erdos669",
+          "upstream_file": "FormalConjectures/ErdosProblems/669.lean",
+          "challenge_module": "Challenge.Erdos669",
+          "solution_module": "Solution.Erdos669",
+          "comparator_config": "Comparator/Erdos669.json",
+          "theorems": [
+            "Erdos669.erdos_669.variants.k_two"
+          ]
+        },
+        {
+          "problem_module": "Erdos712",
+          "upstream_file": "FormalConjectures/ErdosProblems/712.lean",
+          "challenge_module": "Challenge.Erdos712",
+          "solution_module": "Solution.Erdos712",
+          "comparator_config": "Comparator/Erdos712.json",
+          "theorems": [
+            "Erdos712.erdos_712.variants.graph_case",
+            "Erdos712.erdos_712.variants.graph_case_div_sq"
+          ]
+        },
+        {
+          "problem_module": "Erdos802",
+          "upstream_file": "FormalConjectures/ErdosProblems/802.lean",
+          "challenge_module": "Challenge.Erdos802",
+          "solution_module": "Solution.Erdos802",
+          "comparator_config": "Comparator/Erdos802.json",
+          "theorems": [
+            "Erdos802.erdos_802.variants.r_eq_three"
+          ]
+        },
+        {
+          "problem_module": "Erdos818",
+          "upstream_file": "FormalConjectures/ErdosProblems/818.lean",
+          "challenge_module": "Challenge.Erdos818",
+          "solution_module": "Solution.Erdos818",
+          "comparator_config": "Comparator/Erdos818.json",
+          "theorems": [
+            "Erdos818.erdos_818.variants.solymosi"
+          ]
+        },
+        {
+          "problem_module": "Erdos833",
+          "upstream_file": "FormalConjectures/ErdosProblems/833.lean",
+          "challenge_module": "Challenge.Erdos833",
+          "solution_module": "Solution.Erdos833",
+          "comparator_config": "Comparator/Erdos833.json",
+          "theorems": [
+            "Erdos833.erdos_833"
+          ]
+        },
+        {
+          "problem_module": "OeisA226163",
+          "upstream_file": "FormalConjectures/OEIS/226163.lean",
+          "challenge_module": "Challenge.OeisA226163",
+          "solution_module": "Solution.OeisA226163",
+          "comparator_config": "Comparator/OeisA226163.json",
+          "theorems": [
+            "OeisA226163.conjecture"
+          ]
+        }
+      ]
+    },
+    "Bundle3_ColtonA111291": {
+      "problem_module_count": 1,
+      "theorem_count": 2,
+      "modules": [
+        {
+          "problem_module": "OeisA111291",
+          "upstream_file": "FormalConjectures/OEIS/111291.lean",
+          "challenge_module": "Challenge.OeisA111291",
+          "solution_module": "Solution.OeisA111291",
+          "comparator_config": "Comparator/OeisA111291.json",
+          "theorems": [
+            "OeisA111291.colton_conjecture",
+            "OeisA111291.conjecture"
+          ]
+        }
+      ]
+    }
+  }
+}

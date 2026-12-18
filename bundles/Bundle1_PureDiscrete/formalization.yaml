@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "EFT Formal Conjectures Proofs — Bundle 1 (Pure Discrete Number Theory, Combinatorics & Graph Theory)"
+  authors: ["Jesse J. Shaffer I"]
+  responsible_maintainers: ["Jesse J. Shaffer I"]
+  license: "Apache-2.0"
+  description: >
+    Self-contained Lean 4.36.0 kernel-checked formal proofs by Jesse J. Shaffer I for 32
+    research-solved declarations across 24 problem files in google-deepmind/formal-conjectures.
+    Zero custom axioms, zero sorry, zero native_decide.
+
+sources:
+  - title: "Formal Conjectures Repository (Google DeepMind)"
+    authors: ["The Formal Conjectures Authors"]
+    id: "https://github.com/google-deepmind/formal-conjectures"
+    type: "other"
+    relationship: "formalizes"
+    note: "Challenge statements match google-deepmind/formal-conjectures (commit cf95275a) verbatim."
+
+classification:
+  arxiv: [math.NT, math.CO]
+  msc2020: [11A41, 11B75, 05C55, 05D05, 05C35]
+
+status:
+  scope: >
+    Complete, self-contained Lean 4.36.0 proofs of 32 upstream declarations from
+    google-deepmind/formal-conjectures using only standard Lean axioms (propext, Classical.choice,
+    Quot.sound), with zero sorrys and zero compiler-trust axioms.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: "AgohGiuga.agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga"
+      file: "Solution/AgohGiuga.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/AgohGiuga.json"
+    - declaration: "ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2"
+      file: "Solution/ClaudesCycles.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/ClaudesCycles.json"
+    - declaration: "Erdos1008.erdos_1008.variants.folkman"
+      file: "Solution/Erdos1008.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos1008.json"
+    - declaration: "Erdos1189.erdos_1189.variants.simpson"
+      file: "Solution/Erdos1189.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos1189.json"
+    - declaration: "Erdos138.monoAP_guarantee_set_nonempty"
+      file: "Solution/Erdos138.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos138.json"
+    - declaration: "Erdos150.erdos_150.variants.seymour"
+      file: "Solution/Erdos150.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos150.json"
+    - declaration: "Erdos150.erdos_150.variants.erdos_nesetril"
+      file: "Solution/Erdos150.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos150.json"
+    - declaration: "Erdos151.erdos_151.variants.cliqueFree_three"
+      file: "Solution/Erdos151.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos151.json"
+    - declaration: "Erdos151.erdos_151.variants.sqrt_bound"
+      file: "Solution/Erdos151.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos151.json"
+    - declaration: "Erdos23.erdos_23.variants.n5_tight"
+      file: "Solution/Erdos23.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos23.json"
+    - declaration: "Erdos273.erdos_273.variants.three"
+      file: "Solution/Erdos273.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos273.json"
+    - declaration: "Erdos291.erdos_291.parts.ii"
+      file: "Solution/Erdos291.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos291.json"
+    - declaration: "Erdos292.erdos_292.variants.mul"
+      file: "Solution/Erdos292.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos292.json"
+    - declaration: "Erdos292.erdos_292.variants.prime_pow"
+      file: "Solution/Erdos292.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos292.json"
+    - declaration: "Erdos292.erdos_292.variants.two_mul"
+      file: "Solution/Erdos292.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos292.json"
+    - declaration: "Erdos602.erdos_602.variants.countable_index"
+      file: "Solution/Erdos602.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos602.json"
+    - declaration: "Erdos629.erdos_629.variants.n_two"
+      file: "Solution/Erdos629.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos629.json"
+    - declaration: "Erdos723.erdos_723.variants.prime_power_is_projplane_order"
+      file: "Solution/Erdos723.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos723.json"
+    - declaration: "Erdos778.erdos_778.variants.clique_succ"
+      file: "Solution/Erdos778.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos778.json"
+    - declaration: "Erdos934.erdos_934.variants.h_one"
+      file: "Solution/Erdos934.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos934.json"
+    - declaration: "Erdos934.erdos_934.variants.h_two"
+      file: "Solution/Erdos934.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Erdos934.json"
+    - declaration: "EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset"
+      file: "Solution/EswarathasanLevineConjecture.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/EswarathasanLevineConjecture.json"
+    - declaration: "Green22.green_22.variants.lower_nine"
+      file: "Solution/Green22.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Green22.json"
+    - declaration: "Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne"
+      file: "Solution/Mersenne.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/Mersenne.json"
+    - declaration: "OeisA100478.conjecture"
+      file: "Solution/OeisA100478.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/OeisA100478.json"
+    - declaration: "RamseyNumbers.ramsey_number_three_three"
+      file: "Solution/RamseyNumbers.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/RamseyNumbers.json"
+    - declaration: "RamseyNumbers.ramsey_number_three_four"
+      file: "Solution/RamseyNumbers.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/RamseyNumbers.json"
+    - declaration: "RamseyNumbers.ramsey_number_three_five"
+      file: "Solution/RamseyNumbers.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/RamseyNumbers.json"
+    - declaration: "RamseyNumbers.ramsey_number_four_four"
+      file: "Solution/RamseyNumbers.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/RamseyNumbers.json"
+    - declaration: "RowlandSequence.rowland_diff_eq_one_or_prime"
+      file: "Solution/RowlandSequence.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/RowlandSequence.json"
+    - declaration: "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament"
+      file: "Solution/SeymourSecondNeighborhoodConjecture.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/SeymourSecondNeighborhoodConjecture.json"
+    - declaration: "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp"
+      file: "Solution/SumnerUniversalTournamentConjecture.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: "Comparator/SumnerUniversalTournamentConjecture.json"
+
+automation:
+  methods:
+    - method: "agent"
+    - method: "manual"
+  notes: "Lean 4 proofs developed and audited with AI coding-agent assistance under the mathematical direction and verification of Jesse J. Shaffer I."
+
+review:
+  status: "self-assessed"
+  notes: "Verified with Lean 4.36.0 (-DwarningAsError=true), leanchecker, #print axioms, and kernel Comparator statement equivalence."

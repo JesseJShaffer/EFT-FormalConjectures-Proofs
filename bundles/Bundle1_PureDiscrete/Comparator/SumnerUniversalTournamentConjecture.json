@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.SumnerUniversalTournamentConjecture",
+  "solution_module": "Solution.SumnerUniversalTournamentConjecture",
+  "theorem_names": [
+    "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

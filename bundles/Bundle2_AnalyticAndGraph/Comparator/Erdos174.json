@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos174",
+  "solution_module": "Solution.Erdos174",
+  "theorem_names": [
+    "Erdos174.erdos_174.variants.spherical"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

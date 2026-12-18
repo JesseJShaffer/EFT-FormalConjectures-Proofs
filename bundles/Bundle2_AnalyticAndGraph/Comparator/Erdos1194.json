@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos1194",
+  "solution_module": "Solution.Erdos1194",
+  "theorem_names": [
+    "Erdos1194.erdos_1194.variants.limsup_eq_top"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

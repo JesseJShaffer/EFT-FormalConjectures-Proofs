@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Green22",
+  "solution_module": "Solution.Green22",
+  "theorem_names": [
+    "Green22.green_22.variants.lower_nine"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

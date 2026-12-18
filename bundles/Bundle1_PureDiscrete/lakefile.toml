@@ -1,0 +1,23 @@
+name = "EFT_FC_Bundle1_PureDiscrete"
+version = "0.1.0"
+defaultTargets = ["SharedDefs", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "8f0b06a5e55dda386538d4d631fca67d6a523055"
+
+[[lean_lib]]
+name = "SharedDefs"
+globs = ["SharedDefs.+"]
+
+[[lean_lib]]
+name = "Challenge"
+globs = ["Challenge.+"]
+
+[[lean_lib]]
+name = "Solution"
+globs = ["Solution.+"]

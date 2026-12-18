@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos499",
+  "solution_module": "Solution.Erdos499",
+  "theorem_names": [
+    "Erdos499.erdos_499.variants.one_le"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

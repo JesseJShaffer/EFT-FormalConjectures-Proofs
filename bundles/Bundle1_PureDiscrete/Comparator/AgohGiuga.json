@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.AgohGiuga",
+  "solution_module": "Solution.AgohGiuga",
+  "theorem_names": [
+    "AgohGiuga.agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

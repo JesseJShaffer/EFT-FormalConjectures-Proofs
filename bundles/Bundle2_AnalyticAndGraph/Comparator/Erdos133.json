@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos133",
+  "solution_module": "Solution.Erdos133",
+  "theorem_names": [
+    "Erdos133.erdos_133.variants.lower_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

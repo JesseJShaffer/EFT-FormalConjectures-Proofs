@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos602",
+  "solution_module": "Solution.Erdos602",
+  "theorem_names": [
+    "Erdos602.erdos_602.variants.countable_index"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

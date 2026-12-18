@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos1084",
+  "solution_module": "Solution.Erdos1084",
+  "theorem_names": [
+    "Erdos1084.erdos_1084.variants.easy_upper_d2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

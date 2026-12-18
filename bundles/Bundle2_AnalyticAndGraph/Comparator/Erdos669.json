@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos669",
+  "solution_module": "Solution.Erdos669",
+  "theorem_names": [
+    "Erdos669.erdos_669.variants.k_two"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

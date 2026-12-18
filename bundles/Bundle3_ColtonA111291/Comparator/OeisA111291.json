@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge.OeisA111291",
+  "solution_module": "Solution.OeisA111291",
+  "theorem_names": [
+    "OeisA111291.colton_conjecture",
+    "OeisA111291.conjecture"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

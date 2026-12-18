@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos833",
+  "solution_module": "Solution.Erdos833",
+  "theorem_names": [
+    "Erdos833.erdos_833"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

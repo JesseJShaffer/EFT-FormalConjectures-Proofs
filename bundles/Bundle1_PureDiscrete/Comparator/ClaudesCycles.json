@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.ClaudesCycles",
+  "solution_module": "Solution.ClaudesCycles",
+  "theorem_names": [
+    "ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

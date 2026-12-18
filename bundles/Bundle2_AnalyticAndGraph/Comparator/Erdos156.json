@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos156",
+  "solution_module": "Solution.Erdos156",
+  "theorem_names": [
+    "Erdos156.erdos_156.variants.greedy_lower_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

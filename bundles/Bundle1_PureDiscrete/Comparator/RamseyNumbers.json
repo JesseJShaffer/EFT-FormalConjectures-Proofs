@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge.RamseyNumbers",
+  "solution_module": "Solution.RamseyNumbers",
+  "theorem_names": [
+    "RamseyNumbers.ramsey_number_three_three",
+    "RamseyNumbers.ramsey_number_three_four",
+    "RamseyNumbers.ramsey_number_three_five",
+    "RamseyNumbers.ramsey_number_four_four"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

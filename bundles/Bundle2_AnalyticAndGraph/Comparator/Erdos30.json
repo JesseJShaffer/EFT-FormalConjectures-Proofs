@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos30",
+  "solution_module": "Solution.Erdos30",
+  "theorem_names": [
+    "Erdos30.erdos_30.variants.erdos_turan"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

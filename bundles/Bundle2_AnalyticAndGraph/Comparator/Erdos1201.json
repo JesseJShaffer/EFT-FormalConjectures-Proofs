@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Erdos1201",
+  "solution_module": "Solution.Erdos1201",
+  "theorem_names": [
+    "Erdos1201.erdos_1201.variants.epsilon_half"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
