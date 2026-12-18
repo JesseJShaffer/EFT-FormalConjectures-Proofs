@@ -3,11 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.GCDMonoid.Finset
-import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Order.Interval.Finset.Nat
+module
 
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.GCDMonoid.Finset
+public import Mathlib.Data.Nat.Prime.Basic
+public import Mathlib.Order.Interval.Finset.Nat
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #28 — Erdős Problem 291 (Harmonic Numerator-Denominator GCD)

@@ -3,11 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-import Mathlib.Order.Lattice.Nat
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FinCases
-import SharedDefs.Erdos150
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Order.Lattice.Nat
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FinCases
+public import SharedDefs.Erdos150
+
+set_option autoImplicit false
+
+@[expose] public section
 
 namespace Erdos150
 

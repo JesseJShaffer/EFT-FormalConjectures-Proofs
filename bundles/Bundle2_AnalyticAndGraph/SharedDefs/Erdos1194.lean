@@ -3,11 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import SharedDefs.Erdos1191
+module
+
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import SharedDefs.Erdos1191
 
 set_option autoImplicit false
+
+@[expose] public section
 
 namespace Erdos1194
 

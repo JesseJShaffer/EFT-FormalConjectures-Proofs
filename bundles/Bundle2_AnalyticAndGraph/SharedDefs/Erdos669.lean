@@ -3,8 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
 
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import SharedDefs.CongruentCommon
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #26 — Erdős Problem 669 (Orchard Problem, `k = 2`)
@@ -29,8 +35,6 @@ Proof:
   points of `S` meets `S` in those exact two points, and distinct `2`-subsets yield
   distinct lines.
 -/
-
-scoped[EuclideanGeometry] notation "ℝ²" => EuclideanSpace ℝ (Fin 2)
 
 open scoped EuclideanGeometry
 

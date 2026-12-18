@@ -3,13 +3,18 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.Asymptotics.Defs
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Nat.Choose.Dvd
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Data.Nat.Prime.Infinite
-import Mathlib.FieldTheory.Finite.Basic
+module
 
+public import Mathlib.Analysis.Asymptotics.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Nat.Choose.Dvd
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Data.Nat.Prime.Infinite
+public import Mathlib.FieldTheory.Finite.Basic
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Points #53–#55 — Erdős Problem 367 (`2`-Full Part Consecutive Products)

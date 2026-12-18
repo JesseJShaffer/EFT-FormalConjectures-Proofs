@@ -3,12 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Nat.Squarefree
-import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.GroupTheory.OrderOfElement
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
 
+public import Mathlib.Data.Nat.Squarefree
+public import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.GroupTheory.OrderOfElement
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #13 — Giuga's Nine-Prime-Factor Lower Bound

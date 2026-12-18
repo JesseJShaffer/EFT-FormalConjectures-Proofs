@@ -3,9 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import SharedDefs.Erdos151
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import SharedDefs.Erdos151
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open SimpleGraph
 namespace Erdos151

@@ -3,15 +3,20 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Basic.Real.Basic
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
-import SharedDefs.Erdos833
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+public import SharedDefs.Erdos833
 
 set_option autoImplicit false
+
+@[expose] public section
+
 variable {V : Type*} [DecidableEq V]
 namespace Erdos833
 
@@ -499,7 +504,7 @@ theorem erdos_833 :
     have hΔ_lt : (Δ : ℝ) < (1 + (1 : ℝ) / 100) ^ r := by
       rcases (Finset.univ : Finset (Fin n)).eq_empty_or_nonempty with hemp | hne
       · have hΔ0 : Δ = 0 := by simp [hΔ_def, hemp]
-        rw [hΔ0]
+        rw [hΔ0, Nat.cast_zero]
         positivity
       · obtain ⟨v₀, -, hv₀⟩ := Finset.exists_mem_eq_sup (Finset.univ : Finset (Fin n)) hne
           (fun v : Fin n => H.hypergraphDegree v)

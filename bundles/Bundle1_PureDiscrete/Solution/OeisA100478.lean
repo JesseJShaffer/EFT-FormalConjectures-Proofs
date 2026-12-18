@@ -3,11 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.NumberTheory.PrimeCounting
-import Mathlib.Order.Lattice.Nat
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import SharedDefs.OeisA100478
+module
+
+public import Mathlib.NumberTheory.PrimeCounting
+public import Mathlib.Order.Lattice.Nat
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import SharedDefs.OeisA100478
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open scoped Nat.Prime
 namespace OeisA100478

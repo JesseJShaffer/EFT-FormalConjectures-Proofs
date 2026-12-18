@@ -3,10 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.NumberTheory.Chebyshev
+module
 
+public import Mathlib.NumberTheory.Chebyshev
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #63 — Erdős Problem 1201 (Greatest Prime Factor of `n(n+1)⋯(n+k)`, `ε = 1/2`)

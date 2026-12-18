@@ -3,11 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Data.Finset.Sort
+module
 
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Finset.Sort
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #61 — Erdős Problem 818 (Solymosi's Sum–Product Energy Bound)

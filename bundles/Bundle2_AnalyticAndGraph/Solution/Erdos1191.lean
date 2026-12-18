@@ -3,11 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import SharedDefs.Erdos1191
+module
+
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import SharedDefs.Erdos1191
 
 set_option autoImplicit false
+
+@[expose] public section
+
 open scoped Classical
 section ErdosSidonCore
 
@@ -600,4 +605,3 @@ theorem erdos_1191.variants.liminf_le {A : Set ℕ} (_hAinf : A.Infinite) (hAsid
   exact Filter.liminf_le_of_frequently_le' hfreq
 
 end Erdos1191
-

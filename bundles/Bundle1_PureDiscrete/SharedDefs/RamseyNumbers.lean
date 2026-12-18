@@ -3,15 +3,20 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.Combinatorics.SimpleGraph.Copy
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Order.Lattice.Nat
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
 
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.Combinatorics.SimpleGraph.Copy
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Order.Lattice.Nat
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Points #46 & #47 — Classical Ramsey Numbers `R(3, 3) = 6` and `R(3, 4) = 9`

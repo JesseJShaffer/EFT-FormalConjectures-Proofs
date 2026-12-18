@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge.Basic",
+  "solution_module": "Solution.Basic",
+  "theorem_names": [
+    "CramerConjecture.cramer_conjecture.variants.westzynthius",
+    "Erdos1084.erdos_1084.variants.easy_upper_d2",
+    "Erdos1148.erdos_1148.variants.weaker",
+    "Erdos1184.erdos_1184.variants.upper",
+    "Erdos1191.erdos_1191.variants.liminf_le",
+    "Erdos1194.erdos_1194.variants.limsup_eq_top",
+    "Erdos1201.erdos_1201.variants.epsilon_half",
+    "Erdos133.erdos_133.variants.lower_bound",
+    "Erdos156.erdos_156.variants.greedy_lower_bound",
+    "Erdos173.erdos_173.variants.equilateral_exception",
+    "Erdos174.erdos_174.variants.spherical",
+    "Erdos30.erdos_30.variants.erdos_turan",
+    "Erdos318.erdos_318.variants.contain_single_even",
+    "Erdos318.erdos_318.parts.i",
+    "Erdos367.erdos_367.parts.ii",
+    "Erdos367.erdos_367.variants.k_le_two",
+    "Erdos367.erdos_367.variants.k_ge_three_lower",
+    "Erdos499.erdos_499.variants.one_le",
+    "Erdos669.erdos_669.variants.k_two",
+    "Erdos712.erdos_712.variants.graph_case",
+    "Erdos712.erdos_712.variants.graph_case_div_sq",
+    "Erdos802.erdos_802.variants.r_eq_three",
+    "Erdos818.erdos_818.variants.solymosi",
+    "Erdos833.erdos_833",
+    "OeisA226163.conjecture"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

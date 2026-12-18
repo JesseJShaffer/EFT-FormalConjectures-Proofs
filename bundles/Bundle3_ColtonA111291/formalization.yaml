@@ -52,12 +52,12 @@ status:
       file: "Solution/OeisA111291.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/OeisA111291.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "OeisA111291.conjecture"
       file: "Solution/OeisA111291.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/OeisA111291.json"
+      comparator_config: "Comparator/comparator.json"
 
 automation:
   methods:

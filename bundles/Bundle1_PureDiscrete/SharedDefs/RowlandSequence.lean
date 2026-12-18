@@ -3,10 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Nat.Prime.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
 
+public import Mathlib.Data.Nat.Prime.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #14 — Rowland's Prime-Generating Recurrence Theorem

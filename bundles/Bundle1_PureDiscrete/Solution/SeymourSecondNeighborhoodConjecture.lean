@@ -3,11 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Finset.Max
-import Mathlib.Tactic.Linarith
-import SharedDefs.SeymourSecondNeighborhoodConjecture
+module
+
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Tactic.Linarith
+public import SharedDefs.SeymourSecondNeighborhoodConjecture
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open Finset
 variable {V : Type*} [Fintype V] [DecidableEq V]

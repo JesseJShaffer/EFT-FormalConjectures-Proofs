@@ -3,15 +3,21 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Copy
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Order.Lattice.Nat
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FinCases
-import SharedDefs.RamseyNumbers
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Copy
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Order.Lattice.Nat
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FinCases
+public import SharedDefs.RamseyNumbers
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open SimpleGraph
 namespace RamseyNumbers

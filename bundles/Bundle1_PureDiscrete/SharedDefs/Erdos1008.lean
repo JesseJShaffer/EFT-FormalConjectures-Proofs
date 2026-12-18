@@ -3,9 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+module
 
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #34 — Erdős Problem 1008 (Folkman's `K_{n, n^2}` Counterexample)

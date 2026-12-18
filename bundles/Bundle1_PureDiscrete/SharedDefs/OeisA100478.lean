@@ -3,11 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.NumberTheory.PrimeCounting
-import Mathlib.Order.Lattice.Nat
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
 
+public import Mathlib.NumberTheory.PrimeCounting
+public import Mathlib.Order.Lattice.Nat
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #52 — OEIS A100478 (Pentanacci `π` Sequence Eventual Constancy)

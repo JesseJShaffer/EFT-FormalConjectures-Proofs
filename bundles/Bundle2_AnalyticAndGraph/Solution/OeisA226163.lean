@@ -3,10 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Nat.Prime.Nth
-import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-import Mathlib.NumberTheory.Wilson
-import SharedDefs.OeisA226163
+module
+
+public import Mathlib.Data.Nat.Prime.Nth
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
+public import Mathlib.NumberTheory.Wilson
+public import SharedDefs.OeisA226163
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open Matrix Polynomial
 namespace OeisA226163

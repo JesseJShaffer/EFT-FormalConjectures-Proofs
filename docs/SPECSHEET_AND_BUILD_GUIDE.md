@@ -2,26 +2,27 @@
 
 **Author:** Jesse J. Shaffer I  
 **Repository:** `https://github.com/JesseJShaffer/EFT-FormalConjectures-Proofs`  
-**Toolchain:** `leanprover/lean4:v4.36.0` · **Mathlib:** `8f0b06a5e55dda386538d4d631fca67d6a523055`  
+**Toolchain:** `leanprover/lean4:v4.36.0` (100% Lean 4 `module` system) · **Mathlib:** `8f0b06a5e55dda386538d4d631fca67d6a523055`  
 **Upstream Reference:** `google-deepmind/formal-conjectures` (`cf95275a`)
 
 ---
 
 ## 1. Bundle Architecture & Verification Summary
 
-Every bundle under `bundles/` is an independent Lake package with **zero EFT dependencies** (100% Mathlib-only) structured specifically for the [Palomar Registry](https://palomar-registry.org/) and Lean FRO [`comparator`](https://github.com/leanprover/comparator):
+Every bundle under `bundles/` is an independent Lean 4.36 `module`-mode Lake package with **zero EFT dependencies** (100% Mathlib-only) structured specifically for the [Palomar Registry](https://palomar-registry.org/) and Lean FRO [`comparator`](https://github.com/leanprover/comparator):
 
-- `SharedDefs/<Problem>.lean`: Verbatim upstream definitions (`FormalConjectures` + `FormalConjecturesForMathlib`) shared identically by `Challenge` and `Solution` (`0 sorry`).
-- `Challenge/<Problem>.lean`: Exact upstream namespace, binder signature, and theorem statement (`:= by sorry`).
-- `Solution/<Problem>.lean`: Complete kernel-checked proof (`0 sorry`, `0 native_decide`, `-DwarningAsError=true`).
-- `Comparator/<Problem>.json`: Per-problem Comparator configuration (`permitted_axioms: ["propext", "Quot.sound", "Classical.choice"]`, `enable_nanoda: true`).
-- `formalization.yaml`: Validated `v0.4` formalization metadata manifest listing every `main_results` entry and its `Comparator/<Problem>.json`.
+- **100% Lean 4 `module` System:** Every `.lean` source file across the entire repository begins with `module` (`0` symlinks, every file `≪ 10,000` lines; every `Challenge` file `< 500` lines and `< 12 KiB`, well under Palomar's `1,000`-line / `100 KiB` limits).
+- `SharedDefs/*.lean`: Verbatim upstream definitions (`FormalConjectures` + `FormalConjecturesForMathlib`) shared identically by `Challenge` and `Solution` (`0 sorry`), with shared types deduplicated into `*Common.lean` modules (`DigraphCommon`, `SidonCommon`, `CongruentCommon`).
+- `Challenge/Basic.lean` (Bundles 1 & 2) / `Challenge/OeisA111291.lean` (Bundle 3): Single consolidated challenge file containing exact upstream namespaces, binder signatures, and theorem statements (`:= by sorry`).
+- `Solution/<Problem>.lean` + `Solution/Basic.lean`: Complete kernel-checked proofs (`0 sorry`, `0 native_decide`, `-DwarningAsError=true`) re-exported through a single barrel module (`Solution.Basic` for Bundles 1 & 2; `Solution.OeisA111291` for Bundle 3).
+- `Comparator/comparator.json`: **One single Comparator configuration per bundle** (`permitted_axioms: ["propext", "Quot.sound", "Classical.choice"]`, `enable_nanoda: true`) checking all declarations of that bundle in one Palomar entry.
+- `formalization.yaml`: Validated `v0.4` formalization metadata manifest listing every `main_results` entry pointing to `Comparator/comparator.json`.
 
 ### Verified Counts & Gates (`59` Declarations Across `46` Upstream Files)
 
-- **`Bundle1_PureDiscrete`**: `24` problem modules, **`32`** pure-discrete (`ℕ/ℤ/ℚ`) `research solved` declarations (`-DwarningAsError=true` PASS, Kernel Comparator `32/32` PASS, `leanchecker Solution` PASS).
-- **`Bundle2_AnalyticAndGraph`**: `21` problem modules, **`25`** analytic / asymptotic / combinatorial-geometry `research solved` declarations (`-DwarningAsError=true` PASS, Kernel Comparator `25/25` PASS, `leanchecker Solution` PASS).
-- **`Bundle3_ColtonA111291`**: `1` problem module (`32` Lean files total), **`2`** declarations closing **Simon Colton's Conjecture (1999)** unconditionally for all `n : ℕ` (`OeisA111291.colton_conjecture`, flipping `@[category research open]` → `@[category research solved]`, plus `OeisA111291.conjecture` asymptotic bound; `-DwarningAsError=true` PASS, Kernel Comparator `2/2` PASS, `leanchecker Solution` PASS).
+- **`Bundle1_PureDiscrete`**: `55` `module`-mode `.lean` files (`Challenge/Basic.lean` = `483`L / `11.0 KiB`), `1` `Comparator/comparator.json`, **`32`** pure-discrete (`ℕ/ℤ/ℚ`) `research solved` declarations (`-DwarningAsError=true` PASS, Kernel Comparator `32/32` `EXACT_EXPR_EQ`, `53/53` `leanchecker -v` PASS).
+- **`Bundle2_AnalyticAndGraph`**: `47` `module`-mode `.lean` files (`Challenge/Basic.lean` = `429`L / `10.1 KiB`), `1` `Comparator/comparator.json`, **`25`** analytic / asymptotic / combinatorial-geometry `research solved` declarations (`-DwarningAsError=true` PASS, Kernel Comparator `25/25` `EXACT_EXPR_EQ`, `45/45` `leanchecker -v` PASS).
+- **`Bundle3_ColtonA111291`**: `32` `module`-mode `.lean` files (`Challenge/OeisA111291.lean` = `25`L / `0.5 KiB`), `1` `Comparator/comparator.json`, **`2`** declarations closing **Simon Colton's Conjecture (1999)** unconditionally for all `n : ℕ` (`OeisA111291.colton_conjecture`, flipping `@[category research open]` → `@[category research solved]`, plus `OeisA111291.conjecture` asymptotic bound; `-DwarningAsError=true` PASS, Kernel Comparator `2/2` `EXACT_EXPR_EQ`, `31/31` `leanchecker -v` PASS).
 
 ---
 
@@ -30,10 +31,9 @@ Every bundle under `bundles/` is an independent Lake package with **zero EFT dep
 ### Step A — Push This Repository to GitHub
 ```bash
 cd /home/nothideokuze/Github/Targets/EFT-FormalConjectures-Proofs
-git init -b main
-git add .
-git commit -m "Initial release: 59 verified Lean 4.36 formal-conjectures proofs across 3 Palomar bundles"
-# Add remote https://github.com/JesseJShaffer/EFT-FormalConjectures-Proofs.git and push
+git add -A
+git commit -m "Palomar compliance: Lean 4 module system and single Comparator/comparator.json per bundle"
+git push
 ```
 
 *(Note: to build any bundle fresh on a machine without a local cache, run `cd bundles/Bundle1_PureDiscrete && lake exe cache get && lake build`.)*
@@ -47,10 +47,13 @@ git apply /home/nothideokuze/Github/Targets/EFT-FormalConjectures-Proofs/pr_patc
 ```
 
 ### Step C — Register Bundles 1, 2, and 3 on Palomar Registry
-Submit the pushed commit SHA of `https://github.com/JesseJShaffer/EFT-FormalConjectures-Proofs` at `https://palomar-registry.org/` for each subdirectory:
-1. Subdirectory `bundles/Bundle1_PureDiscrete` → mints `PALOMAR-...` (ID 1)
-2. Subdirectory `bundles/Bundle2_AnalyticAndGraph` → mints `PALOMAR-...` (ID 2)
-3. Subdirectory `bundles/Bundle3_ColtonA111291` → mints `PALOMAR-...` (ID 3)
+Submit the pushed commit SHA of `https://github.com/JesseJShaffer/EFT-FormalConjectures-Proofs` at `https://palomar-registry.org/` (`3` entries total — one per bundle):
+
+| Palomar Entry | Project Directory | Comparator Configuration | Formalization Metadata |
+|---|---|---|---|
+| **Bundle 1** (`32` theorems) | `bundles/Bundle1_PureDiscrete` | `bundles/Bundle1_PureDiscrete/Comparator/comparator.json` | *(leave blank — auto-reads `formalization.yaml`)* |
+| **Bundle 2** (`25` theorems) | `bundles/Bundle2_AnalyticAndGraph` | `bundles/Bundle2_AnalyticAndGraph/Comparator/comparator.json` | *(leave blank — auto-reads `formalization.yaml`)* |
+| **Bundle 3** (`2` Colton theorems) | `bundles/Bundle3_ColtonA111291` | `bundles/Bundle3_ColtonA111291/Comparator/comparator.json` | *(leave blank — auto-reads `formalization.yaml`)* |
 
 ### Step D — Auto-Patch `formal-conjectures` for `PR 1` (`research solved` Links) & `PR 2` (Flagship Colton `open → solved`)
 ```bash

@@ -3,8 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Bipartite
+module
 
+public import Mathlib.Combinatorics.SimpleGraph.Bipartite
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #32 — Erdős Problem 23 (Balanced `C_5` Blow-Up Tightness for `n = 5`)

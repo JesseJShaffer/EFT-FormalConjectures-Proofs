@@ -3,12 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
 
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #81 — Erdős Problem 802 (Ajtai–Komlós–Szemerédi / Shearer Triangle-Free Bound)

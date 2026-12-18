@@ -3,8 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
 
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #33 — Erdős Problem 1084 (2D Unit-Distance Upper Bound `f 2 n < 3 * n`)

@@ -3,10 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
 
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import SharedDefs.SidonCommon
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #69 — Erdős Problem 156 (Greedy Sidon Lower Bound)
@@ -24,12 +28,6 @@ The Sidon definitions (`IsSidon`, `Finset.greedySidon.go`, `Finset.greedySidon.a
 -/
 
 notation f " ≫ " g => Asymptotics.IsBigO Filter.atTop (g : ℕ → ℝ) (f : ℕ → ℝ)
-
-/-- A Sidon set is a set, such that all pairwise sums of elements are distinct apart from
-coincidences forced by the commutativity of addition. -/
-def IsSidon {α : Type*} [AddCommMonoid α] (A : Set α) : Prop :=
-  ∀ i₁ ∈ A, ∀ j₁ ∈ A, ∀ i₂ ∈ A, ∀ j₂ ∈ A,
-    i₁ + i₂ = j₁ + j₂ → (i₁ = j₁ ∧ i₂ = j₂) ∨ (i₁ = j₂ ∧ i₂ = j₁)
 
 namespace Set
 
@@ -70,12 +68,6 @@ theorem IsSidon.insert {α : Type*} [AddCommMonoid α] {A : Set α} {m : α}
 end Set
 
 namespace Finset
-
-instance {α : Type*} [AddCommMonoid α] (A : Finset α) [DecidableEq α] :
-    Decidable (IsSidon (A : Set α)) := by
-  refine decidable_of_iff (∀ i₁ ∈ A, ∀ j₁ ∈ A, ∀ i₂ ∈ A, ∀ j₂ ∈ A,
-    i₁ + i₂ = j₁ + j₂ → (i₁ = j₁ ∧ i₂ = j₂) ∨ (i₁ = j₂ ∧ i₂ = j₁)) ?_
-  rfl
 
 theorem IsSidon.insert_ge_max' {A : Finset ℕ} (h : A.Nonempty) (hA : IsSidon (A : Set ℕ))
     {s : ℕ} (hs : 2 * A.max' h + 1 ≤ s) :

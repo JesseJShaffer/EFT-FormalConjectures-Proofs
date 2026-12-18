@@ -3,10 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.Real.Sqrt
-import SharedDefs.Erdos1148
+module
+
+public import Mathlib.Analysis.Real.Sqrt
+public import SharedDefs.Erdos1148
 
 set_option autoImplicit false
+
+@[expose] public section
+
 namespace Erdos1148
 
 private lemma sq_le_self_add_two_sqrt {a n : ℕ} (ha : a ^ 2 ≤ n) :

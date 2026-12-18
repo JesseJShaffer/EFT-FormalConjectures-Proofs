@@ -3,10 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Order.Interval.Finset.Nat
+module
 
+public import Mathlib.Order.Interval.Finset.Nat
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #94 — Green's Open Problem 22 (Lower Bound 9)

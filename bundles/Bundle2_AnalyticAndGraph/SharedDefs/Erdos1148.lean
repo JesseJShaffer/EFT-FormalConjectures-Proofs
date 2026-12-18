@@ -3,10 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.Real.Sqrt
+module
 
+public import Mathlib.Analysis.Real.Sqrt
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #88 — Erdős Problem 1148 (Weaker Bound `n + 2 √n`)

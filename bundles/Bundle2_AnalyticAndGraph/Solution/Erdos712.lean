@@ -3,10 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Topology.Instances.Real.Lemmas
-import SharedDefs.Erdos712
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import SharedDefs.Erdos712
 
 set_option autoImplicit false
+
+@[expose] public section
+
 variable {V : Type*} [DecidableEq V]
 open Filter
 open scoped Topology

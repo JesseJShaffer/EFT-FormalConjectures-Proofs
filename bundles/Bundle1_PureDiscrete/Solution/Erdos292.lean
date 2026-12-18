@@ -3,18 +3,24 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.GCDMonoid.Finset
-import Mathlib.Algebra.IsPrimePow
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Data.Rat.Cast.Order
-import Mathlib.Order.Interval.Finset.Nat
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import SharedDefs.Erdos292
+module
+
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.GCDMonoid.Finset
+public import Mathlib.Algebra.IsPrimePow
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Data.Rat.Cast.Order
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import SharedDefs.Erdos292
+
+set_option autoImplicit false
+
+@[expose] public section
 
 namespace Erdos292
 

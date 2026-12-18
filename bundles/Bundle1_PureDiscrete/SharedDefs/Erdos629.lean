@@ -3,9 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
+module
 
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Points #35 & #37 — Erdős Problem 629 (Property B Equivalence & `n(2) = 6`)

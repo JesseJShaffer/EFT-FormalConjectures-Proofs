@@ -3,8 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import SharedDefs.Erdos1084
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import SharedDefs.Erdos1084
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open scoped ENNReal Finset
 open Finset Metric Real

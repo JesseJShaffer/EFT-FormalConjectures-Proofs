@@ -3,10 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Nat.Prime.Nth
-import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-import Mathlib.NumberTheory.Wilson
+module
 
+public import Mathlib.Data.Nat.Prime.Nth
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
+public import Mathlib.NumberTheory.Wilson
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #42 — OEIS A226163 (Zhi-Wei Sun's Legendre Matrix Determinant)

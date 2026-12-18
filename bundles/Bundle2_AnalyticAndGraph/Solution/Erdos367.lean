@@ -3,13 +3,19 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.Asymptotics.Defs
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Nat.Choose.Dvd
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Data.Nat.Prime.Infinite
-import Mathlib.FieldTheory.Finite.Basic
-import SharedDefs.Erdos367
+module
+
+public import Mathlib.Analysis.Asymptotics.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Nat.Choose.Dvd
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Data.Nat.Prime.Infinite
+public import Mathlib.FieldTheory.Finite.Basic
+public import SharedDefs.Erdos367
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open Asymptotics Filter
 namespace Erdos367
@@ -74,7 +80,7 @@ private lemma sq_le_B_two {d n : ℕ} (hn : n ≠ 0) (hd : d ^ 2 ∣ n) : d ^ 2 
 
 /-- The quadratic extension `R[√2]` modeled as pairs `(re, im)` with `im` scaling `√2`. -/
 @[ext]
-private structure Q2 (R : Type*) where
+structure Q2 (R : Type*) where
   re : R
   im : R
 

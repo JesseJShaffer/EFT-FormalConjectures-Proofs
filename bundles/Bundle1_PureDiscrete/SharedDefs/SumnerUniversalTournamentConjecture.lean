@@ -3,12 +3,18 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
-import Mathlib.Data.Fintype.Card
-import Mathlib.Order.Interval.Finset.Nat
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
 
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import SharedDefs.DigraphCommon
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #50 — Sharpness of Sumner's Universal Tournament Conjecture
@@ -35,25 +41,9 @@ For every `n ≥ 2`:
    out-neighbors, so no injective digraph homomorphism `D →g G` can exist.
 -/
 
-/--
-Verbatim 2-line `Digraph` structure from `Mathlib.Combinatorics.Digraph.Basic`
-(inlined for read-only verification without rebuilding Mathlib `.olean`s).
--/
-@[ext]
-structure Digraph (V : Type*) where
-  /-- The adjacency relation of a digraph. -/
-  Adj : V → V → Prop
-
 namespace Digraph
 
 variable {V W : Type*}
-
-/--
-A **tournament** is a directed graph in which every pair of distinct vertices is connected
-by exactly one directed edge.
--/
-def IsTournament (G : Digraph V) : Prop :=
-  (∀ v, ¬ G.Adj v v) ∧ (∀ u v, u ≠ v → (G.Adj u v ↔ ¬ G.Adj v u))
 
 /--
 An **orientation** of an undirected simple graph `H` is a digraph `D` whose edges

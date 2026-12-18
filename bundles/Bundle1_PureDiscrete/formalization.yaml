@@ -37,162 +37,162 @@ status:
       file: "Solution/AgohGiuga.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/AgohGiuga.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2"
       file: "Solution/ClaudesCycles.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/ClaudesCycles.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos1008.erdos_1008.variants.folkman"
       file: "Solution/Erdos1008.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos1008.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos1189.erdos_1189.variants.simpson"
       file: "Solution/Erdos1189.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos1189.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos138.monoAP_guarantee_set_nonempty"
       file: "Solution/Erdos138.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos138.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos150.erdos_150.variants.seymour"
       file: "Solution/Erdos150.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos150.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos150.erdos_150.variants.erdos_nesetril"
       file: "Solution/Erdos150.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos150.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos151.erdos_151.variants.cliqueFree_three"
       file: "Solution/Erdos151.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos151.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos151.erdos_151.variants.sqrt_bound"
       file: "Solution/Erdos151.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos151.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos23.erdos_23.variants.n5_tight"
       file: "Solution/Erdos23.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos23.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos273.erdos_273.variants.three"
       file: "Solution/Erdos273.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos273.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos291.erdos_291.parts.ii"
       file: "Solution/Erdos291.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos291.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos292.erdos_292.variants.mul"
       file: "Solution/Erdos292.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos292.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos292.erdos_292.variants.prime_pow"
       file: "Solution/Erdos292.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos292.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos292.erdos_292.variants.two_mul"
       file: "Solution/Erdos292.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos292.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos602.erdos_602.variants.countable_index"
       file: "Solution/Erdos602.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos602.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos629.erdos_629.variants.n_two"
       file: "Solution/Erdos629.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos629.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos723.erdos_723.variants.prime_power_is_projplane_order"
       file: "Solution/Erdos723.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos723.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos778.erdos_778.variants.clique_succ"
       file: "Solution/Erdos778.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos778.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos934.erdos_934.variants.h_one"
       file: "Solution/Erdos934.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos934.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos934.erdos_934.variants.h_two"
       file: "Solution/Erdos934.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Erdos934.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset"
       file: "Solution/EswarathasanLevineConjecture.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/EswarathasanLevineConjecture.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Green22.green_22.variants.lower_nine"
       file: "Solution/Green22.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Green22.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne"
       file: "Solution/Mersenne.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/Mersenne.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "OeisA100478.conjecture"
       file: "Solution/OeisA100478.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/OeisA100478.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "RamseyNumbers.ramsey_number_three_three"
       file: "Solution/RamseyNumbers.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/RamseyNumbers.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "RamseyNumbers.ramsey_number_three_four"
       file: "Solution/RamseyNumbers.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/RamseyNumbers.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "RamseyNumbers.ramsey_number_three_five"
       file: "Solution/RamseyNumbers.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/RamseyNumbers.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "RamseyNumbers.ramsey_number_four_four"
       file: "Solution/RamseyNumbers.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/RamseyNumbers.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "RowlandSequence.rowland_diff_eq_one_or_prime"
       file: "Solution/RowlandSequence.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/RowlandSequence.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament"
       file: "Solution/SeymourSecondNeighborhoodConjecture.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/SeymourSecondNeighborhoodConjecture.json"
+      comparator_config: "Comparator/comparator.json"
     - declaration: "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp"
       file: "Solution/SumnerUniversalTournamentConjecture.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/SumnerUniversalTournamentConjecture.json"
+      comparator_config: "Comparator/comparator.json"
 
 automation:
   methods:

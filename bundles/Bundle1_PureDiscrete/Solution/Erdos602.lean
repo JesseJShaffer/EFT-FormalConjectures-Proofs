@@ -3,8 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Set.Card
-import SharedDefs.Erdos602
+module
+
+public import Mathlib.Data.Set.Card
+public import SharedDefs.Erdos602
+
+set_option autoImplicit false
+
+@[expose] public section
 
 open Set
 namespace Erdos602

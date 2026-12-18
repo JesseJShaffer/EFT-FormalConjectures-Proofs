@@ -3,11 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Finset.Max
-import Mathlib.Tactic.Linarith
+module
 
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Tactic.Linarith
+public import SharedDefs.DigraphCommon
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #51 — Seymour's Second Neighborhood Conjecture for Tournaments (Dean's Conjecture)
@@ -41,26 +47,6 @@ Proof overview (Havet–Thomassé 2000 median-order method):
      `s' = d + 1` gives `|A(s) ∩ (d, n - 1)| ≤ |G(s) ∩ (d, n - 1)|`. Summing yields `|A(s)| ≤ |G(s)|`.
 5. At `s = 0`, `A(0) = outNeighbors T' x` and `G(0) ⊆ secondOutNeighbors T' x`.
 -/
-
-/--
-Verbatim 2-line `Digraph` structure from `Mathlib.Combinatorics.Digraph.Basic`
-(inlined for read-only verification without rebuilding Mathlib `.olean`s).
--/
-@[ext]
-structure Digraph (V : Type*) where
-  /-- The adjacency relation of a digraph. -/
-  Adj : V → V → Prop
-
-namespace Digraph
-
-/--
-A **tournament** is a directed graph in which every pair of distinct vertices is connected
-by exactly one directed edge.
--/
-def IsTournament {V : Type*} (G : Digraph V) : Prop :=
-  (∀ v, ¬ G.Adj v v) ∧ (∀ u v, u ≠ v → (G.Adj u v ↔ ¬ G.Adj v u))
-
-end Digraph
 
 open Finset
 

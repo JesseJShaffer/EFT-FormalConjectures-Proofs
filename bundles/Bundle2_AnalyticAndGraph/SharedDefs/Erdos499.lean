@@ -3,12 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Matrix.Mul
+module
 
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Matrix.Mul
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #70 — Erdős Problem 499 (Marcus–Ree Diagonal Sum Lower Bound)

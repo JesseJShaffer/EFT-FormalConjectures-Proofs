@@ -3,14 +3,20 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Nat.Factorial.Basic
-import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.GroupTheory.OrderOfElement
-import Mathlib.NumberTheory.Harmonic.Defs
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import SharedDefs.EswarathasanLevineConjecture
+module
+
+public import Mathlib.Data.Nat.Factorial.Basic
+public import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.GroupTheory.OrderOfElement
+public import Mathlib.NumberTheory.Harmonic.Defs
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import SharedDefs.EswarathasanLevineConjecture
+
+set_option autoImplicit false
+
+@[expose] public section
 
 namespace EswarathasanLevineConjecture
 
@@ -175,7 +181,7 @@ private theorem coprime_factorial_of_lt {p : ℕ} (hp : p.Prime) :
 
 /-- Wolstenholme's theorem: for any prime `p ≥ 5`, `H_{p - 1}` has numerator divisible by `p ^ 2`
 with denominator coprime to `p`. -/
-theorem wolstenholme_pDivisibleRat {p : ℕ} (hp : p.Prime) (hp5 : 5 ≤ p) :
+private theorem wolstenholme_pDivisibleRat {p : ℕ} (hp : p.Prime) (hp5 : 5 ≤ p) :
     pDivisibleRat p 2 (harmonic (p - 1)) := by
   have : Fact p.Prime := ⟨hp⟩
   have : NeZero p := ⟨hp.ne_zero⟩

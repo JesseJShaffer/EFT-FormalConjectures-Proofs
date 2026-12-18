@@ -3,10 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Topology.Instances.Real.Lemmas
+module
 
+public import Mathlib.Topology.Instances.Real.Lemmas
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Points #67–#68 — Erdős Problem 712 (Turán's Theorem for Graphs)

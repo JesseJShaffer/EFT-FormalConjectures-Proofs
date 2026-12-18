@@ -3,10 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.FieldTheory.Finite.GaloisField
+module
 
+public import Mathlib.FieldTheory.Finite.GaloisField
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #71 — Erdős Problem 723 (Projective Planes of Prime Power Order)

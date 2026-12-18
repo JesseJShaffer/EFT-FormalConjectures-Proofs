@@ -3,10 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.NumberTheory.Chebyshev
-import SharedDefs.Erdos1201
+module
+
+public import Mathlib.Data.Nat.Prime.Factorial
+public import Mathlib.NumberTheory.Chebyshev
+public import SharedDefs.Erdos1201
 
 set_option autoImplicit false
+
+@[expose] public section
+
 open Nat Filter Finset
 namespace Erdos1201
 
@@ -126,7 +132,7 @@ private lemma mertens_upper_bound {z : ℕ} (hz : 1 ≤ z) :
     rw [log_nat_eq_sum_factorization (Nat.factorial_ne_zero z)]
     have hsub : primesLE z ⊆ (z !).primeFactors := fun p hp =>
       Nat.mem_primeFactors.mpr ⟨(Nat.mem_primesBelow.mp hp).2,
-        (Nat.mem_primesBelow.mp hp).2.dvd_factorial.mpr (Nat.lt_succ_iff.mp (Nat.mem_primesBelow.mp hp).1),
+        (Nat.Prime.dvd_factorial (Nat.mem_primesBelow.mp hp).2).mpr (Nat.lt_succ_iff.mp (Nat.mem_primesBelow.mp hp).1),
         Nat.factorial_ne_zero z⟩
     refine le_trans (Finset.sum_le_sum (fun p hp => ?_))
       (Finset.sum_le_sum_of_subset_of_nonneg hsub (fun p hp _ =>
@@ -236,7 +242,7 @@ private lemma small_primes_log_bound (k x n : ℕ) (hn1 : 1 ≤ n) (hnx : n < x)
     rw [log_nat_eq_sum_factorization (Nat.factorial_ne_zero (k + 1))]
     exact Finset.sum_le_sum_of_subset_of_nonneg (fun p hp => Nat.mem_primeFactors.mpr
       ⟨(Nat.mem_primesBelow.mp hp).2,
-        (Nat.mem_primesBelow.mp hp).2.dvd_factorial.mpr (le_of_lt (Nat.mem_primesBelow.mp hp).1),
+        (Nat.Prime.dvd_factorial (Nat.mem_primesBelow.mp hp).2).mpr (le_of_lt (Nat.mem_primesBelow.mp hp).1),
         Nat.factorial_ne_zero (k + 1)⟩) (fun p hp _ => mul_nonneg (Nat.cast_nonneg _)
         (Real.log_nonneg (by exact_mod_cast (Nat.prime_of_mem_primeFactors hp).one_le)))
   calc _ ≤ ∑ p ∈ primesLE k, _ := Finset.sum_le_sum hterm

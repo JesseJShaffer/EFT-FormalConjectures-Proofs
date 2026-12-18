@@ -3,11 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
 
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import SharedDefs.SidonCommon
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Points #90–#91 — Erdős Problems 1191 (Infinite Sidon Sets) & 1194 (Perfect Difference Sets)
@@ -32,12 +36,6 @@ Proof outline:
   `n ≥ N₀`, then every `n ∈ [max N₀ 1, ⌊x / M⌋]` is a difference of two elements of `A ∩ [1, x]`,
   forcing `|A ∩ [1, x]|^2 ≥ x / (4 M)` for all large `x`, contradicting Part 1's frequent upper bound.
 -/
-
-/-- A Sidon set is a set such that all pairwise sums of elements are distinct apart from
-coincidences forced by the commutativity of addition. -/
-def IsSidon {α : Type*} [AddCommMonoid α] (A : Set α) : Prop :=
-  ∀ i₁ ∈ A, ∀ j₁ ∈ A, ∀ i₂ ∈ A, ∀ j₂ ∈ A,
-    i₁ + i₂ = j₁ + j₂ → (i₁ = j₁ ∧ i₂ = j₂) ∨ (i₁ = j₂ ∧ i₂ = j₁)
 
 /-- A perfect difference set modulo `n` is a set `D` such that the map `(a, b) ↦ a - b` from
 `D.offDiag` to `{x : ZMod n | x ≠ 0}` is a bijection. -/

@@ -3,11 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-import Mathlib.Order.Lattice.Nat
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Ring
+module
 
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Order.Lattice.Nat
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Ring
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #22 — Erdős Problem 150 (Seymour Minimal Cuts Lower Bound)

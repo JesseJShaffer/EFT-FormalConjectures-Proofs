@@ -3,8 +3,13 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Data.Set.Card
+module
 
+public import Mathlib.Data.Set.Card
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #24 — Erdős Problem 602 (Countable Index Property B)

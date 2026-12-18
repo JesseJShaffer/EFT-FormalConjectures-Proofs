@@ -3,16 +3,21 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.GroupTheory.Perm.Cycle.Basic
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.IntervalCases
-import Mathlib.Tactic.FinCases
+module
 
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.IntervalCases
+public import Mathlib.Tactic.FinCases
+
+set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board #129 — Claude's Cycles: Impossibility for `m = 2` (Aubert–Schneider 1982 / Knuth 2026)

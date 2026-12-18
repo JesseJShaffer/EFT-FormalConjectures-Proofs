@@ -3,12 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.NumberTheory.Chebyshev
-import Mathlib.NumberTheory.SmoothNumbers
-import SharedDefs.CramerConjecture
+module
+
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.SmoothNumbers
+public import SharedDefs.CramerConjecture
 
 set_option autoImplicit false
+
+@[expose] public section
+
 namespace CramerConjecture
 
 section WestzynthiusHelpers

@@ -3,13 +3,18 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Combinatorics.SimpleGraph.Metric
-import Mathlib.Combinatorics.SimpleGraph.DegreeSum
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import SharedDefs.Erdos934
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import SharedDefs.Erdos934
 
 set_option autoImplicit false
+
+@[expose] public section
+
 namespace Erdos934
 
 private lemma one_le_edist_iff {V : Type*} {G : SimpleGraph V} {a b : V} :

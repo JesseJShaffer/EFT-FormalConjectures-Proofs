@@ -3,10 +3,14 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
 
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import SharedDefs.CongruentCommon
 
 set_option autoImplicit false
+
+@[expose] public section
 
 /-!
 # Peg Board Point #99 — Erdős Problem 174 (Every Ramsey Set is Spherical — EGMRSS 1973)
@@ -37,12 +41,6 @@ Proof (Erdős–Graham–Montgomery–Rothschild–Spencer–Straus 1973):
    `K^m` colors by `x ↦ (j ↦ ⌊K * Int.fract ((b' j / 2) * ‖x‖^2)⌋₊)`. Any monochromatic congruent
    copy `p` satisfies `|1/2 - Z| ≤ N_tot / K < 1/4` for an integer `Z : ℤ`, contradiction.
 -/
-
-/-- A congruence between indexed sets of vertices `v₁` and `v₂`.
-Inlined verbatim from `Mathlib/Topology/MetricSpace/Congruence.lean:42-43`. -/
-def Congruent {ι P₁ P₂ : Type*} [PseudoEMetricSpace P₁] [PseudoEMetricSpace P₂]
-    (v₁ : ι → P₁) (v₂ : ι → P₂) : Prop :=
-  ∀ i₁ i₂, edist (v₁ i₁) (v₁ i₂) = edist (v₂ i₁) (v₂ i₂)
 
 namespace EuclideanGeometry
 

@@ -3,10 +3,15 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.FieldTheory.Finite.GaloisField
-import SharedDefs.Erdos723
+module
+
+public import Mathlib.FieldTheory.Finite.GaloisField
+public import SharedDefs.Erdos723
 
 set_option autoImplicit false
+
+@[expose] public section
+
 variable (P L : Type*) [Membership P L]
 variable {P L}
 variable (L)

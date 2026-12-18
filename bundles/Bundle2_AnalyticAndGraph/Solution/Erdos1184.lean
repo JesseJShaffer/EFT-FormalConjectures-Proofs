@@ -3,11 +3,16 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Nat.Prime.Factorial
-import SharedDefs.Erdos1184
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Nat.Prime.Factorial
+public import SharedDefs.Erdos1184
 
 set_option autoImplicit false
+
+@[expose] public section
+
 namespace Erdos1184
 
 private lemma prod_Icc_eq_factorial_mul_choose (n k : ℕ) :

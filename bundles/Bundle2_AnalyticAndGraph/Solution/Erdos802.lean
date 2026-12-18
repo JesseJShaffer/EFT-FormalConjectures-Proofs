@@ -3,12 +3,17 @@ Copyright (c) 2026 Jesse J. Shaffer I. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jesse J. Shaffer I
 -/
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Combinatorics.SimpleGraph.Clique
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import SharedDefs.Erdos802
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Combinatorics.SimpleGraph.Clique
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import SharedDefs.Erdos802
 
 set_option autoImplicit false
+
+@[expose] public section
+
 variable {α : Type*} [Fintype α] [DecidableEq α]
 open Real
 namespace Erdos802
