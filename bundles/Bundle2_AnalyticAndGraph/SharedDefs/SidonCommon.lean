@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Defs
 public import Mathlib.Data.Finset.Basic
+public import Mathlib.Data.Finset.Card
 
 set_option autoImplicit false
 
