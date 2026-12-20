@@ -162,29 +162,6 @@ noncomputable def maxMinimalCuts (n : ℕ) : ℕ :=
 end Erdos150
 end Shared_Erdos150
 
-section Shared_Erdos151
-namespace SimpleGraph
-
-def IsBigMaximalClique {V : Type*} (G : SimpleGraph V) (s : Finset V) : Prop :=
-  Maximal (fun t : Finset V ↦ G.IsClique (t : Set V)) s ∧ 2 ≤ s.card
-
-def IsCliqueTransversal {V : Type*} (G : SimpleGraph V) (T : Finset V) : Prop :=
-  ∀ s, G.IsBigMaximalClique s → ∃ v ∈ s, v ∈ T
-
-noncomputable def cliqueTransversalNumber {V : Type*} (G : SimpleGraph V) : ℕ :=
-  sInf {k | ∃ T : Finset V, G.IsCliqueTransversal T ∧ T.card = k}
-
-end SimpleGraph
-
-namespace Erdos151
-
-open SimpleGraph
-
-noncomputable def H (n : ℕ) : ℕ :=
-  sSup {k | ∀ G : SimpleGraph (Fin n), G.CliqueFree 3 → ∃ s, G.IsNIndepSet k s}
-end Erdos151
-end Shared_Erdos151
-
 section Shared_Erdos23
 open SimpleGraph BigOperators
 
@@ -207,40 +184,6 @@ structure CoveringSystem (R : Type*) [CommSemiring R] where
 structure StrictCoveringSystem (R : Type*) [CommSemiring R] extends CoveringSystem R where
   injective_moduli : moduli.Injective
 end Shared_Erdos273
-
-section Shared_Erdos291
-open Nat Finset Set
-
-namespace Erdos291
-
-def L (n : ℕ) : ℕ :=
-  (Finset.Icc 1 n).lcm (fun x ↦ x)
-
-def a (n : ℕ) : ℕ :=
-  ∑ k ∈ Finset.Icc 1 n, L n / k
-end Erdos291
-end Shared_Erdos291
-
-section Shared_Erdos292
-namespace Erdos292
-
-def A : Set ℕ :=
-  {n | ∃ S : Finset ℕ, S ⊆ Finset.Icc 1 n ∧ n ∈ S ∧ ∑ m ∈ S, (1 : ℚ) / m = 1}
-end Erdos292
-end Shared_Erdos292
-
-section Shared_Erdos602
-open Set
-
-namespace Erdos602
-
-def IsMonochromatic {α : Type*} (f : α → Fin 2) (A : Set α) : Prop :=
-  ∀ x ∈ A, ∀ y ∈ A, f x = f y
-
-def HasPropertyB {α : Type*} (I : Type*) (A : I → Set α) : Prop :=
-  ∃ f : α → Fin 2, ∀ i, ¬IsMonochromatic f (A i)
-end Erdos602
-end Shared_Erdos602
 
 section Shared_Erdos629
 namespace SimpleGraph
@@ -396,18 +339,6 @@ def harmonicNumDivisibleSet (p : ℕ) : Set ℕ :=
   {n : ℕ | 1 ≤ n ∧ (p : ℤ) ∣ (harmonic n).num}
 end EswarathasanLevineConjecture
 end Shared_EswarathasanLevineConjecture
-
-section Shared_Green22
-open Finset
-
-namespace Green22
-
-def HasMonochromaticSumProduct (N : ℕ) (r : ℕ) (coloring : Icc 1 N → Fin r) : Prop :=
-  ∃ x y : ℕ, 3 ≤ x ∧ 3 ≤ y ∧
-    ∃ h_sum : x + y ∈ Icc 1 N, ∃ h_prod : x * y ∈ Icc 1 N,
-      coloring ⟨x + y, h_sum⟩ = coloring ⟨x * y, h_prod⟩
-end Green22
-end Shared_Green22
 
 section Shared_Mersenne
 def mersenne (p : ℕ) : ℕ :=
@@ -612,28 +543,6 @@ end Erdos150
 end
 
 section
-open SimpleGraph
-namespace Erdos151
-
-theorem erdos_151.variants.cliqueFree_three (n : ℕ) (G : SimpleGraph (Fin n))
-    (hG : G.CliqueFree 3) : cliqueTransversalNumber G ≤ n - H n := by
-  sorry
-
-end Erdos151
-end
-
-section
-open SimpleGraph
-namespace Erdos151
-
-theorem erdos_151.variants.sqrt_bound (n : ℕ) (G : SimpleGraph (Fin n)) :
-    cliqueTransversalNumber G ≤ n - Nat.sqrt n := by
-  sorry
-
-end Erdos151
-end
-
-section
 open SimpleGraph BigOperators
 namespace Erdos23
 
@@ -655,59 +564,6 @@ theorem erdos_273.variants.three : ∃ c : StrictCoveringSystem ℕ, ∀ i, ∃ 
   sorry
 
 end Erdos273
-end
-
-section
-open Nat Finset Set
-namespace Erdos291
-
-theorem erdos_291.parts.ii :
-    { n : ℕ | Nat.gcd (a n) (L n) > 1 }.Infinite := by
-  sorry
-
-end Erdos291
-end
-
-section
-namespace Erdos292
-
-theorem erdos_292.variants.mul : ∀ m ∈ A, ∀ n ∈ A, m * n ∈ A := by
-  sorry
-
-end Erdos292
-end
-
-section
-namespace Erdos292
-
-theorem erdos_292.variants.prime_pow : ∀ n ∈ A, ¬ IsPrimePow n := by
-  sorry
-
-end Erdos292
-end
-
-section
-namespace Erdos292
-
-theorem erdos_292.variants.two_mul : ∀ n ∈ A, 1 < n → 2 * n ∈ A := by
-  sorry
-
-end Erdos292
-end
-
-section
-open Set
-namespace Erdos602
-
-theorem erdos_602.variants.countable_index :
-    ∀ {α : Type*} (A : ℕ → Set α),
-      (∀ i, (A i).Countable ∧ (A i).Infinite) →
-      (∀ i j, i ≠ j → (A i ∩ A j).Finite) →
-      (∀ i j, i ≠ j → Set.ncard (A i ∩ A j) ≠ 1) →
-      HasPropertyB ℕ A := by
-  sorry
-
-end Erdos602
 end
 
 section
@@ -770,17 +626,6 @@ theorem eswarathasan_levine_three_elements_subset {p : ℕ} (hp : p.Prime) (hp5 
   sorry
 
 end EswarathasanLevineConjecture
-end
-
-section
-open Finset
-namespace Green22
-
-theorem green_22.variants.lower_nine : ∀ r : ℕ, r ≠ 0 →
-    ∀ N : ℕ, (∀ c : Icc 1 N → Fin r, HasMonochromaticSumProduct N r c) → 9 ≤ N := by
-  sorry
-
-end Green22
 end
 
 section

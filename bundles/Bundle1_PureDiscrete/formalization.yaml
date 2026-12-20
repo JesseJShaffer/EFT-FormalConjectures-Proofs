@@ -8,9 +8,13 @@ project:
   responsible_maintainers: ["Jesse J. Shaffer I"]
   license: "Apache-2.0"
   description: >
-    Self-contained Lean 4.36.0 kernel-checked formal proofs by Jesse J. Shaffer I for 32
-    research-solved declarations across 24 problem files in google-deepmind/formal-conjectures.
-    Zero custom axioms, zero sorry, zero native_decide.
+    Self-contained Lean 4.36.0 kernel-checked formal proofs by Jesse J. Shaffer I for 24
+    substantive research-solved declarations across 19 problem modules in
+    google-deepmind/formal-conjectures (commit cf95275a). Routine/elementary lemmas
+    (Green22.lower_nine, Erdos602.countable_index, Erdos151, Erdos291.parts.ii, Erdos292)
+    have been removed from this Comparator selection. Classical theorems are formally reproved
+    from scratch in Mathlib (zero custom axioms, zero sorry, zero native_decide); explicit
+    witness constructions and adapted proofs are identified individually in sources below.
 
 sources:
   - title: "Formal Conjectures Repository (Google DeepMind)"
@@ -19,6 +23,146 @@ sources:
     type: "other"
     relationship: "formalizes"
     note: "Challenge statements match google-deepmind/formal-conjectures (commit cf95275a) verbatim."
+  - title: "Beweis einer Baudetschen Vermutung"
+    authors: ["B. L. van der Waerden"]
+    id: "https://en.wikipedia.org/wiki/Van_der_Waerden%27s_theorem"
+    type: "article"
+    location: "Nieuw Arch. Wiskd. (2) 15 (1927), 212-216; Erdos138.monoAP_guarantee_set_nonempty"
+    relationship: "formalizes"
+    note: "Independently reproved self-contained Lean formalization of van der Waerden's theorem using fans and pigeonhole."
+  - title: "Combinatorial relations and chromatic graphs"
+    authors: ["R. E. Greenwood", "A. M. Gleason"]
+    id: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1"
+    type: "article"
+    location: "Canad. J. Math. 7 (1955), 1-7; Radziszowski Dynamic Survey DS1; RamseyNumbers R(3,3)=6, R(3,4)=9, R(3,5)=14, R(4,4)=18"
+    relationship: "formalizes"
+    note: "Independently reproved exact small classical Ramsey values with explicit critical graph witnesses (C5, Paley/circulant graphs)."
+  - title: "A natural prime-generating recurrence"
+    authors: ["E. S. Rowland"]
+    id: "https://oeis.org/A106108"
+    type: "article"
+    location: "J. Integer Seq. 11 (2008), Article 08.2.8; RowlandSequence.rowland_diff_eq_one_or_prime"
+    relationship: "formalizes"
+    note: "Formally reproved in Lean 4 (OEIS A106108 / A132199)."
+  - title: "Squaring a tournament: a proof of Dean's conjecture"
+    authors: ["D. C. Fisher"]
+    id: "https://en.wikipedia.org/wiki/Second_neighborhood_problem"
+    type: "article"
+    location: "J. Graph Theory 23 (1996), 43-48; SeymourSecondNeighborhoodConjecture.variants.tournament"
+    relationship: "formalizes"
+    note: "Formalized via the median-order proof technique of Havet and Thomasse (2000), J. Graph Theory 35, 244-256."
+  - title: "Median orders of tournaments: a tool for the second neighborhood problem and Sumner's conjecture"
+    authors: ["F. Havet", "S. Thomasse"]
+    id: "https://en.wikipedia.org/wiki/Second_neighborhood_problem"
+    type: "article"
+    location: "J. Graph Theory 35 (2000), 244-256; SeymourSecondNeighborhoodConjecture.variants.tournament"
+    relationship: "adapts"
+    note: "Median-order swap argument formalized directly on finite tournament permutations."
+  - title: "Trees in tournaments"
+    authors: ["R. Haggkvist", "A. Thomason"]
+    id: "https://en.wikipedia.org/wiki/Sumner%27s_conjecture"
+    type: "article"
+    location: "Combinatorica 11 (1991), 123-130; SumnerUniversalTournamentConjecture.variants.sharp"
+    relationship: "formalizes"
+    note: "Sharpness construction showing 2n-3 vertices do not suffice for every n-vertex oriented tree (see also Kuhn-Mycroft-Osthus, PLMS 2011)."
+  - title: "Giuga's conjecture on primality"
+    authors: ["D. Borwein", "J. M. Borwein", "P. B. Borwein", "R. Girgensohn"]
+    id: "https://en.wikipedia.org/wiki/Agoh-Giuga_conjecture"
+    type: "article"
+    location: "Amer. Math. Monthly 103 (1996), 40-50; AgohGiuga.variants.le_primeFactors_card_of_isStrongGiuga"
+    relationship: "formalizes"
+    note: "Formally reproved lower bound (at least 9 prime factors for any strong Giuga number), building on Giuga (1950) and Bedocchi (1985)."
+  - title: "Graphes orientes indecomposables en circuits hamiltoniens"
+    authors: ["J. Aubert", "B. Schneider"]
+    id: "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf"
+    type: "article"
+    location: "J. Combin. Theory Ser. B 32 (1982), 347-349; Knuth, Claude's Cycles (2026); ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2"
+    relationship: "formalizes"
+    note: "Self-contained impossibility proof for decomposing the directed torus (ZMod 2)^3 into 3 Hamiltonian cycles."
+  - title: "Large subgraphs without complete bipartite graphs"
+    authors: ["D. Conlon", "J. Fox", "B. Sudakov"]
+    id: "https://arxiv.org/abs/1401.6711"
+    type: "preprint"
+    location: "arXiv:1401.6711 (2014); Erdos1008.variants.folkman"
+    relationship: "formalizes"
+    note: "Formalizes the extremal C4-free subgraph bound in K_{n, n^2} (Folkman / Erdos Problem 1008)."
+  - title: "Regular coverings of the integers by arithmetic progressions"
+    authors: ["R. J. Simpson"]
+    id: "https://www.erdosproblems.com/1189"
+    type: "article"
+    location: "Acta Arith. 45 (1985), 145-152; Erdos1189.variants.simpson"
+    relationship: "formalizes"
+    note: "Formally reproves Simpson's upper bound n <= 2^(|M|-1) for irreducible covering sets (Erdos Problem 1189)."
+  - title: "On a question of Erdos and Nesetril about minimal cuts in a graph"
+    authors: ["D. Bradac"]
+    id: "https://arxiv.org/abs/2409.02974"
+    type: "preprint"
+    location: "arXiv:2409.02974 (2024); Erdos150.variants.seymour and erdos_nesetril"
+    relationship: "formalizes"
+    note: "Reproves the 3^m lower bound (Seymour's construction) and disproves equality for all m via the C5 counterexample."
+  - title: "Max Cuts in Triangle-free Graphs (Erdos Problem 23)"
+    authors: ["J. Balogh", "F. C. Clemen", "B. Lidicky"]
+    id: "https://arxiv.org/abs/2103.14179"
+    type: "preprint"
+    location: "arXiv:2103.14179 (2021); Erdos23.variants.n5_tight"
+    relationship: "formalizes"
+    note: "Explicit 25-vertex triangle-free graph witness proving tightness at n=5 (bipartization requires >= 25 edge deletions)."
+  - title: "Erdos Problem 273 — Prime-minus-one covering system (p >= 3 variant)"
+    authors: ["P. Erdos"]
+    id: "https://www.erdosproblems.com/273"
+    type: "other"
+    location: "Erdos273.variants.three (upstream notes missing literature reference)"
+    relationship: "adapts"
+    note: "Independently constructed explicit 12-modulus strict covering system (LCM 360) for primes {3,5,7,11,13,19,31,37,41,61,73,181} with hierarchical modular cascade proof by Jesse J. Shaffer I."
+  - title: "Choosability in graphs"
+    authors: ["P. Erdos", "A. L. Rubin", "H. Taylor"]
+    id: "https://www.renyi.hu/~p_erdos/1980-07.pdf"
+    type: "article"
+    location: "Congr. Numer. XXVI (1980), 125-157; Erdos629.variants.n_two"
+    relationship: "formalizes"
+    note: "Formally proves n(2) = 6 for 2-choosability of bipartite graphs (see also Hanson-MacGillivray-Toft 1996)."
+  - title: "Erdos Problem 723 — Prime power projective planes (existence direction)"
+    authors: ["P. Erdos"]
+    id: "https://www.erdosproblems.com/723"
+    type: "other"
+    location: "Erdos723.variants.prime_power_is_projplane_order"
+    relationship: "formalizes"
+    note: "Standard finite-field projective plane PG(2, GF(q)) construction over GaloisField p k."
+  - title: "On a clique-building game of Erdos"
+    authors: ["A. Malekshahian", "S. Spiro"]
+    id: "https://arxiv.org/abs/2410.18304"
+    type: "preprint"
+    location: "arXiv:2410.18304 (2024); Erdos778.variants.clique_succ"
+    relationship: "formalizes"
+    note: "Formally reproves the step-down implication from Alice winning Clique(n) (see also Guy, AMM 1983)."
+  - title: "The maximum number of edges in 2K2-free graphs of bounded degree"
+    authors: ["F. R. K. Chung", "A. Gyarfas", "Z. Tuza", "W. T. Trotter"]
+    id: "https://www.erdosproblems.com/934"
+    type: "article"
+    location: "Discrete Math. 81 (1990), 129-135; Erdos934.variants.h_one and h_two"
+    relationship: "formalizes"
+    note: "Formally reproves h(1, d) = d+1 (d != 2) and the tight even-d value 4*h(2, d) = 5*d^2 + 4 (see also Cambie et al. 2022)."
+  - title: "On the distribution of harmonic numbers modulo a prime"
+    authors: ["A. Eswarathasan", "E. Levine"]
+    id: "https://oeis.org/A092101"
+    type: "article"
+    location: "Discrete Math. 91 (1991), 249-257; EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset"
+    relationship: "adapts"
+    note: "Formalized using ExactFlickerTheorem #010 wave-t non-multiple harmonic slices for p >= 5 (see also Boyd 1994)."
+  - title: "Sur les nombres de Mersenne depourvus de diviseurs carres"
+    authors: ["A. Rotkiewicz"]
+    id: "https://en.wikipedia.org/wiki/Wieferich_prime"
+    type: "article"
+    location: "Mat. Vesnik 2(17) (1965), 78-80; Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne"
+    relationship: "formalizes"
+    note: "Formally reproved classical implication: infinitely many squarefree Mersenne numbers imply infinitely many non-Wieferich primes."
+  - title: "OEIS A100478 — Pentanacci pi recurrence"
+    authors: ["OEIS Foundation"]
+    id: "https://oeis.org/A100478"
+    type: "other"
+    location: "OeisA100478.conjecture"
+    relationship: "formalizes"
+    note: "Complete self-contained formalization proving eventual stabilization in {66, 67, 68, 70, 71, 72} for all positive 5-tuple seeds."
 
 classification:
   arxiv: [math.NT, math.CO]
@@ -26,9 +170,9 @@ classification:
 
 status:
   scope: >
-    Complete, self-contained Lean 4.36.0 proofs of 32 upstream declarations from
-    google-deepmind/formal-conjectures using only standard Lean axioms (propext, Classical.choice,
-    Quot.sound), with zero sorrys and zero compiler-trust axioms.
+    Complete, self-contained Lean 4.36.0 proofs of 24 substantive upstream declarations across
+    19 problem modules from google-deepmind/formal-conjectures using only standard Lean axioms
+    (propext, Classical.choice, Quot.sound), with zero sorrys and zero compiler-trust axioms.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]
@@ -68,16 +212,6 @@ status:
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
       comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos151.erdos_151.variants.cliqueFree_three"
-      file: "Solution/Erdos151.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos151.erdos_151.variants.sqrt_bound"
-      file: "Solution/Erdos151.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos23.erdos_23.variants.n5_tight"
       file: "Solution/Erdos23.lean"
       sorry_count: 0
@@ -85,31 +219,6 @@ status:
       comparator_config: "Comparator/comparator.json"
     - declaration: "Erdos273.erdos_273.variants.three"
       file: "Solution/Erdos273.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos291.erdos_291.parts.ii"
-      file: "Solution/Erdos291.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos292.erdos_292.variants.mul"
-      file: "Solution/Erdos292.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos292.erdos_292.variants.prime_pow"
-      file: "Solution/Erdos292.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos292.erdos_292.variants.two_mul"
-      file: "Solution/Erdos292.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Erdos602.erdos_602.variants.countable_index"
-      file: "Solution/Erdos602.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
       comparator_config: "Comparator/comparator.json"
@@ -140,11 +249,6 @@ status:
       comparator_config: "Comparator/comparator.json"
     - declaration: "EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset"
       file: "Solution/EswarathasanLevineConjecture.lean"
-      sorry_count: 0
-      axioms: [propext, Classical.choice, Quot.sound]
-      comparator_config: "Comparator/comparator.json"
-    - declaration: "Green22.green_22.variants.lower_nine"
-      file: "Solution/Green22.lean"
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
       comparator_config: "Comparator/comparator.json"
